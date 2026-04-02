@@ -1,0 +1,93 @@
+# ============================================
+# LOGS - Archivos de registro/errores
+# ============================================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ============================================
+# DEPENDENCIAS - Node modules y lock files
+# ============================================
+node_modules/
+# Descomenta solo si distribuyes el proyecto
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# ============================================
+# BUILD & DIST - Archivos compilados
+# ============================================
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# ============================================
+# VARIABLES DE ENTORNO - IMPORTANTE: NO ENVIAR CREDENCIALES
+# ============================================
+.env
+.env.local
+.env.*.local
+.env*.local
+
+# ============================================
+# EDITOR & IDE - Archivos de configuración local
+# ============================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# ============================================
+# TESTING - Coverage y reportes de pruebas
+# ============================================
+coverage/
+.nyc_output/
+
+# Cypress
+/cypress/videos/
+/cypress/screenshots/
+
+# Vitest
+__screenshots__/
+
+# ============================================
+# DESARROLLO - Archivos temporales y caché
+# ============================================
+.eslintcache
+.stylelintcache
+
+# Vite
+*.timestamp-*-*.mjs
+
+# ============================================
+# SISTEMA OPERATIVO - Archivos del SO
+# ============================================
+.DS_Store
+Thumbs.db
+.directory
+
+# ============================================
+# HERRAMIENTAS DE DESARROLLO
+# ============================================
+# IDE temporal files
+.project
+.classpath
+*.swp
+*.swo
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
